@@ -1,6 +1,0 @@
-{
-  "id": "exp_001",
-  "hypothesis": "higher frequency cap increases CTR",
-  "variants": ["control", "cap_5"],
-  "traffic_split": [0.5, 0.5]
-}
