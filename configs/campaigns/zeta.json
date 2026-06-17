@@ -1,0 +1,16 @@
+{
+  "campaign": "zeta",
+  "enabled": true,
+  "budget": {
+    "daily": 300,
+    "currency": "USD"
+  },
+  "targeting": {
+    "geos": [
+      "JP"
+    ],
+    "platforms": [
+      "ios"
+    ]
+  }
+}
