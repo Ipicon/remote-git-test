@@ -1,0 +1,5 @@
+{
+  "bid_strategy": "auto",
+  "frequency_cap": 3,
+  "viewability_threshold": 0.5
+}

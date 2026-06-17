@@ -1,0 +1,6 @@
+{
+  "campaign": "globo",
+  "enabled": false,
+  "budget": { "daily": 1200, "currency": "EUR" },
+  "targeting": { "geos": ["DE", "FR"], "platforms": ["android"] }
+}

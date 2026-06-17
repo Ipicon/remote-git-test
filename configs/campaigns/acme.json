@@ -1,0 +1,6 @@
+{
+  "campaign": "acme",
+  "enabled": true,
+  "budget": { "daily": 500, "currency": "USD" },
+  "targeting": { "geos": ["US", "CA"], "platforms": ["web", "ios"] }
+}
